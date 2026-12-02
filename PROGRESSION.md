@@ -2,8 +2,8 @@
 ## Benjamin Leitao Lopes et Sam Lagger
 
 <ul>
-     <li>Ajout d'un fichier hebergement + Ajout des images des hotel sur le fichier hébergement </li>
-     <li>DébutSiteTransport</li> 
+     <li>Commit(c508a4) siteTransportsFini</li>
+     <li>Commit(123d1e) DébutSiteTransport</li> 
      <li>Commit(c508a45) siteTransportsFini</li>
  </ul>
 
